@@ -1,0 +1,251 @@
+{
+  "name": "Youssef Mahdi",
+  "headline": "AI & Data Engineer",
+  "location": {
+    "city": "Rabat",
+    "country": "Morocco"
+  },
+  "summary": "I build computer vision systems, data pipelines, and AI tools that help people make decisions from complex data.",
+  "url": "https://www.youssefmahdi.com/",
+  "contact": {
+    "email": "mryoussefmahdi@gmail.com",
+    "profiles": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/youssefmahdi/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mahdiyoussef"
+      },
+      {
+        "label": "Kaggle",
+        "url": "https://www.kaggle.com/mryoussefmahdi"
+      }
+    ]
+  },
+  "skills": {
+    "AI & ML": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "OpenCV",
+      "YOLO",
+      "U-Net",
+      "SHAP",
+      "RAG",
+      "AI agents"
+    ],
+    "Data engineering": [
+      "SQL",
+      "Spark",
+      "Airflow",
+      "Kafka",
+      "dbt",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "ML systems & cloud": [
+      "MLflow",
+      "Docker",
+      "CI/CD",
+      "FastAPI",
+      "Flask",
+      "AWS",
+      "Google Cloud"
+    ]
+  },
+  "experience": [
+    {
+      "organization": "Nextronic, ABA Technology",
+      "role": "Data Scientist · Master’s capstone internship",
+      "periodAndLocation": "February–July 2026 · Casablanca",
+      "summary": "I built an on-premises visual inspection system for quality assurance. It uses YOLO for detection and U-Net for segmentation, with an MLflow workflow for training, deployment, and monitoring. The first application was electric motor stators in aerospace.",
+      "sourceUrl": "https://www.youssefmahdi.com/#nextronic",
+      "outcomesUrl": "https://www.youssefmahdi.com/impact.html#inspection",
+      "reportedOutcomes": {
+        "Inspection precision": "99%",
+        "Reduction in inspection costs": "40%"
+      }
+    },
+    {
+      "organization": "POGO",
+      "role": "Data Engineer & Backend Developer · Internship",
+      "periodAndLocation": "April–June 2023 · Fès",
+      "summary": "I contributed to the backend and mobile architecture as part of the team that built and launched POGO’s electric scooter rental platform with live fleet tracking.",
+      "sourceUrl": "https://www.youssefmahdi.com/#pogo",
+      "outcomesUrl": "https://www.youssefmahdi.com/impact.html#mobility",
+      "reportedOutcomes": {
+        "Platform users after launch": "15,000+",
+        "Reduction in cloud costs": "20%"
+      }
+    },
+    {
+      "organization": "CODREAM",
+      "role": "Data Analyst Intern",
+      "periodAndLocation": "April–May 2022 · Hybrid",
+      "summary": "I integrated business intelligence reporting into an e-commerce platform so the team could track conversion rates, sales, and profit.",
+      "sourceUrl": "https://www.youssefmahdi.com/#codream"
+    },
+    {
+      "organization": "SAHAM Assurance",
+      "role": "Summer Intern",
+      "periodAndLocation": "August 2021 · Morocco",
+      "summary": "",
+      "sourceUrl": "https://www.youssefmahdi.com/#saham"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Institut National des Postes et Télécommunications (INPT)",
+      "affiliation": "",
+      "credentials": [
+        {
+          "name": "Master’s Degree in Big Data & IoT",
+          "periodAndLocation": "2024–2026 · Rabat"
+        }
+      ]
+    },
+    {
+      "institution": "École Supérieure de Technologie d’Essaouira",
+      "affiliation": "Université Cadi Ayyad",
+      "credentials": [
+        {
+          "name": "Bachelor’s Degree in Information Systems & Software Engineering",
+          "periodAndLocation": "2022–2023 · Essaouira"
+        },
+        {
+          "name": "University Diploma in Business Intelligence & Data Science",
+          "periodAndLocation": "2020–2022 · Essaouira"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Morocco Climate & Water Observatory",
+      "area": "Geospatial data engineering",
+      "summary": "An observatory that brings rainfall, temperature, soil moisture, and mapped infrastructure into one view so users can compare climate and water indicators across Morocco.",
+      "technologies": [
+        "Spark",
+        "Airflow",
+        "dbt",
+        "Streamlit"
+      ],
+      "caseStudyUrl": "https://www.youssefmahdi.com/architecture.html#climate",
+      "links": [
+        {
+          "label": "Source & screenshots",
+          "url": "https://github.com/mahdiyoussef/morocco-climate-and-water"
+        },
+        {
+          "label": "Streamlit dashboard",
+          "url": "https://moroccoclimate2024.streamlit.app/"
+        },
+        {
+          "label": "Demo guide",
+          "url": "https://www.youssefmahdi.com/demo.html#observatory"
+        }
+      ]
+    },
+    {
+      "name": "Vision Studio",
+      "area": "Computer vision & MLOps",
+      "summary": "A platform for running vision workflows across different camera types and ML models from a common interface.",
+      "technologies": [
+        "Python",
+        "React",
+        "YOLO",
+        "Docker"
+      ],
+      "caseStudyUrl": "https://www.youssefmahdi.com/architecture.html#vision",
+      "links": [
+        {
+          "label": "Source repository",
+          "url": "https://github.com/mahdiyoussef/vision-studio"
+        }
+      ]
+    },
+    {
+      "name": "Stress Peak Detection from EEG",
+      "area": "Signal processing",
+      "summary": "A collaborative project that uses signal processing and a CNN–LSTM to study stress classification from EEG recordings.",
+      "technologies": [
+        "SciPy",
+        "FastICA",
+        "Keras",
+        "CNN–LSTM"
+      ],
+      "caseStudyUrl": "https://www.youssefmahdi.com/architecture.html#eeg",
+      "links": [
+        {
+          "label": "Source repository",
+          "url": "https://github.com/mahdiyoussef/stress-peaks-detection"
+        },
+        {
+          "label": "Preprocessing code",
+          "url": "https://github.com/mahdiyoussef/stress-peaks-detection/blob/main/src/preprocessing/eeg_preprocessor.py"
+        }
+      ]
+    },
+    {
+      "name": "Agents for Agriculture",
+      "area": "Agentic AI",
+      "summary": "A retrieval-augmented generation system for questions about irrigation, crop management, and water use.",
+      "technologies": [
+        "Python",
+        "ChromaDB",
+        "FastAPI",
+        "AWS"
+      ],
+      "caseStudyUrl": "https://www.youssefmahdi.com/architecture.html#agriculture",
+      "links": [
+        {
+          "label": "Source & architecture",
+          "url": "https://github.com/mahdiyoussef/agents-for-agriculture"
+        }
+      ]
+    },
+    {
+      "name": "Explainable IoT Intrusion Detection",
+      "area": "Explainable machine learning",
+      "summary": "A collaborative Kaggle project that classifies benign and malicious network traffic and examines which features drive those predictions.",
+      "technologies": [
+        "PyTorch",
+        "Transformer",
+        "SHAP",
+        "CIC IIoT"
+      ],
+      "caseStudyUrl": "https://www.youssefmahdi.com/architecture.html#iot",
+      "links": [
+        {
+          "label": "Kaggle notebook",
+          "url": "https://www.kaggle.com/code/mryoussefmahdi/eplainable-model-for-iot-attacks-classification"
+        },
+        {
+          "label": "Notebook guide",
+          "url": "https://www.youssefmahdi.com/demo.html#notebook"
+        }
+      ]
+    },
+    {
+      "name": "Finance ETL on Google Cloud",
+      "area": "Cloud data engineering",
+      "summary": "An invoice-to-cash and support analytics project for a fictional B2B SaaS company, covering overdue invoices, payment risk, and support costs.",
+      "technologies": [
+        "Python",
+        "dbt",
+        "BigQuery",
+        "Terraform"
+      ],
+      "caseStudyUrl": "https://www.youssefmahdi.com/architecture.html#finance",
+      "links": [
+        {
+          "label": "Source & architecture",
+          "url": "https://github.com/mahdiyoussef/finance-etl-gcp"
+        }
+      ]
+    }
+  ],
+  "outcomesNote": "Figures are from my CV. User adoption and cloud cost reduction are POGO team outcomes."
+}

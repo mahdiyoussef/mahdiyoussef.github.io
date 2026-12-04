@@ -15,9 +15,9 @@ python3 -m http.server 8125 --bind 127.0.0.1
 1. Create a public repository named `mahdiyoussef.github.io` on GitHub. If that repository already exists, review its content before adding these files.
 2. Copy the **contents** of this folder to the root of the repository’s `main` branch. Include the `assets` folder and the hidden `.nojekyll` file.
 3. Open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save.
-4. When GitHub reports a successful deployment, visit [mahdiyoussef.github.io](https://mahdiyoussef.github.io/).
+4. When GitHub reports a successful deployment, visit [www.youssefmahdi.com](https://www.youssefmahdi.com/). The repository’s `CNAME` records the custom domain configured in Pages.
 
-The site uses relative links and can also be deployed as a GitHub project site. See the [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+The site uses relative navigation links and can also be deployed as a GitHub project site. If the public URL changes, update the canonical links in all four HTML pages and regenerate the recruiter files. Crawlers look for `robots.txt` at the host root. See the [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Edit the content
 
@@ -28,6 +28,19 @@ The site uses relative links and can also be deployed as a GitHub project site. 
 - `assets/site.css` and `assets/site.js` contain the styling, project filters, and cover illustrations. The website needs no build step, API keys, or external assets.
 
 The homepage photograph is an AI-generated illustration of an automated visual inspection station. The project covers are illustrative and contain no measured project data. Font attribution is in [FONT-LICENSE.txt](assets/FONT-LICENSE.txt).
+
+## Recruiter and crawler files
+
+- `llms.txt` gives recruiting agents a short index with direct links to the profile and project evidence.
+- `profile.md` and `profile.json` contain the public location, contact details, experience, education, skills, and project links. The homepage links to the text index and advertises the JSON version.
+- The homepage contains Schema.org `ProfilePage` and `Person` metadata. `robots.txt` allows crawling and points to `sitemap.xml`, which lists the four HTML pages.
+
+After editing the portfolio content, regenerate the exports and the homepage metadata with Python 3.9 or later. Publish the generated files alongside the HTML. GitHub Pages serves them directly.
+
+```sh
+python3 scripts/generate_recruiter_profile.py
+python3 scripts/generate_recruiter_profile.py --check
+```
 
 ### Homepage artwork
 

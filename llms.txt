@@ -1,0 +1,15 @@
+# Youssef Mahdi · AI & Data Engineer
+
+> AI and data engineer based in Rabat, Morocco, with work in computer vision, data pipelines, and retrieval-augmented generation.
+
+## Recruiter profile
+
+- [Profile in Markdown](profile.md): Public contact details, skills, experience, education, project evidence, and reported outcomes.
+- [Profile in JSON](profile.json): The same profile as structured data for programmatic retrieval.
+- [Portfolio](./): The original profile, project summaries, and contact links.
+
+## Portfolio evidence
+
+- [Project case studies](architecture.html): Technical details and source links for selected projects.
+- [Professional impact](impact.html): Reported outcomes from professional experience.
+- [Project demos](demo.html): Dashboard and notebook walkthroughs.
